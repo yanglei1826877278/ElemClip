@@ -1,0 +1,336 @@
+/* ElemClip 内容脚本样式 */
+
+#elemclip-overlay {
+    /* 样式在 JS 中动态设置 */
+}
+
+#elemclip-panel {
+    /* 样式在 JS 中动态设置 */
+}
+
+#elemclip-notification {
+    /* 样式在 JS 中动态设置 */
+}
+
+/* 模态框样式 */
+.elemclip-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: transparent;
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-end;
+    z-index: 999999;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.elemclip-modal-container {
+    background: white;
+    border-radius: 0;
+    width: 40%;
+    max-width: 40%;
+    min-width: 400px;
+    height: 100vh;
+    max-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: none;
+    overflow: hidden;
+    margin: 0;
+    position: relative;
+    pointer-events: auto;
+    border-left: 1px solid #e0e0e0;
+}
+
+.elemclip-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    background: white;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.elemclip-modal-header h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+    font-weight: 600;
+}
+
+.elemclip-modal-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* 顶部工具栏 */
+.elemclip-modal-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 12px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    background: white;
+    flex-shrink: 0;
+}
+
+.elemclip-modal-toolbar-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.elemclip-modal-wordwrap-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    color: #666;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.elemclip-modal-wordwrap-btn:hover {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.elemclip-modal-wordwrap-btn.active {
+    background: #2196F3;
+    color: white;
+}
+
+.elemclip-modal-wordwrap-btn.active:hover {
+    background: #1976D2;
+}
+
+.elemclip-modal-wordwrap-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+
+.elemclip-modal-close-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    color: #666;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.elemclip-modal-close-btn:hover {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.elemclip-modal-close-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* 复制、编辑、格式化按钮样式 */
+.elemclip-modal-copy-btn,
+.elemclip-modal-edit-btn,
+.elemclip-modal-format-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    color: #666;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.elemclip-modal-copy-btn:hover,
+.elemclip-modal-edit-btn:hover,
+.elemclip-modal-format-btn:hover {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.elemclip-modal-copy-btn svg,
+.elemclip-modal-edit-btn svg,
+.elemclip-modal-format-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+.elemclip-modal-content {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+    margin: 0;
+}
+
+/* 行号容器 */
+.elemclip-modal-line-numbers {
+    background: white;
+    border-right: none;
+    padding: 20px 0 20px 0;
+    text-align: right;
+    user-select: none;
+    overflow: hidden;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #999;
+    min-width: 50px;
+    flex-shrink: 0;
+}
+
+.elemclip-modal-line-number {
+    padding: 0 12px;
+    height: 1.6em;
+    display: block;
+    line-height: 1.6;
+}
+
+/* 文本区域容器 */
+.elemclip-modal-text-wrapper {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.elemclip-modal-text-display {
+    flex: 1;
+    background: white;
+    border: none;
+    border-radius: 0;
+    padding: 20px;
+    padding-left: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    white-space: pre-wrap; /* 默认自动换行 */
+    word-wrap: break-word;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    resize: none;
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 400px;
+    overflow-y: auto;
+    overflow-x: hidden; /* 默认隐藏横向滚动条 */
+    margin: 0;
+}
+
+.elemclip-modal-text-display:focus {
+    outline: none;
+    border-color: #2196F3;
+    box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.1);
+}
+
+.elemclip-modal-text-display[readonly] {
+    background: white;
+    cursor: default;
+}
+
+.elemclip-modal-text-display:not([readonly]) {
+    background: white;
+    cursor: text;
+}
+
+.elemclip-modal-footer {
+    display: none;
+}
+
+/* 旧的footer样式备份 */
+.elemclip-modal-footer-old {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 16px 20px;
+    border-top: 1px solid #e0e0e0;
+    background: white;
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.elemclip-modal-footer .btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.elemclip-modal-footer .btn-small {
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.elemclip-modal-footer .btn-primary {
+    background: #2196F3;
+    color: white;
+}
+
+.elemclip-modal-footer .btn-primary:hover {
+    background: #1976D2;
+}
+
+.elemclip-modal-footer .btn:not(.btn-primary) {
+    background: #f5f5f5;
+    color: #333;
+}
+
+.elemclip-modal-footer .btn:not(.btn-primary):hover {
+    background: #e0e0e0;
+}
+
+.elemclip-modal-footer .btn-format {
+    background: #4CAF50;
+    color: white;
+}
+
+.elemclip-modal-footer .btn-format:hover {
+    background: #45a049;
+}
+
+.elemclip-modal-text-display::-webkit-scrollbar {
+    width: 8px;
+}
+
+.elemclip-modal-text-display::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.elemclip-modal-text-display::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+.elemclip-modal-text-display::-webkit-scrollbar-thumb:hover {
+    background: #999;
+}
+

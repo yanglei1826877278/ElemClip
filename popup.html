@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElemClip</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>
+                <img src="icons/icon32.png" alt="ElemClip" class="header-icon">
+                ElemClip
+            </h1>
+            <p class="subtitle">选择页面元素并提取文本</p>
+        </header>
+        
+        <div class="actions">
+            <button id="activateBtn" class="btn btn-primary">激活选择模式</button>
+            <button id="clearHistoryBtn" class="btn btn-secondary">清空历史</button>
+        </div>
+        
+        <div class="shortcuts">
+            <div class="shortcut-item">
+                <span>快捷键</span>
+                <button id="setShortcutBtn" class="btn-shortcut">设置快捷键</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>复制格式</h2>
+            <div class="copy-format-options">
+                <label class="radio-option">
+                    <input type="radio" name="copyFormat" value="text" id="formatText" checked>
+                    <span>仅复制文字</span>
+                </label>
+                <label class="radio-option">
+                    <input type="radio" name="copyFormat" value="html" id="formatHtml">
+                    <span>复制HTML结构</span>
+                </label>
+                <label class="radio-option">
+                    <input type="radio" name="copyFormat" value="markdown" id="formatMarkdown">
+                    <span>复制为Markdown</span>
+                </label>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>最近提取的文本</h2>
+            <div id="textHistory" class="text-history">
+                <div class="empty-state">暂无提取记录</div>
+            </div>
+        </div>
+        
+        <div class="current-text section">
+            <h2>当前提取的文本</h2>
+            <div class="text-display-wrapper">
+                <textarea id="currentText" class="text-display" placeholder="点击&quot;激活选择模式&quot;后选择页面元素" readonly></textarea>
+                <button id="expandBtn" class="expand-btn" title="放大显示">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" />
+                    </svg>
+                </button>
+            </div>
+            <div class="button-group" style="display: none;" id="buttonGroup">
+                <button id="copyCurrentBtn" class="btn btn-small">复制</button>
+                <button id="formatHtmlBtn" class="btn btn-small btn-format" style="display: none;">格式化</button>
+                <button id="editToggleBtn" class="btn btn-small btn-edit" style="display: none;">编辑</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="libs/beautify-html.js?v=1.0.0"></script>
+    <script src="popup.js?v=1.0.0"></script>
+</body>
+</html>
+

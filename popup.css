@@ -1,0 +1,422 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 400px;
+    min-height: 500px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+.container {
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #2196F3;
+}
+
+.header h1 {
+    font-size: 24px;
+    color: #2196F3;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.header-icon {
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #666;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    flex: 1;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-primary {
+    background: #2196F3;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #1976D2;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(33, 150, 243, 0.3);
+}
+
+.btn-secondary {
+    background: #f44336;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #d32f2f;
+}
+
+.btn-small {
+    margin-top: 10px;
+    padding: 6px 12px;
+    font-size: 12px;
+    background: #4CAF50;
+    color: white;
+}
+
+.btn-small:hover {
+    background: #45a049;
+}
+
+.button-group {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.btn-format {
+    background: #FF9800;
+    color: white;
+}
+
+.btn-format:hover {
+    background: #F57C00;
+}
+
+.btn-edit {
+    background: #9C27B0;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #7B1FA2;
+}
+
+.btn-save {
+    background: #4CAF50;
+    color: white;
+}
+
+.btn-save:hover {
+    background: #45a049;
+}
+
+.shortcuts {
+    margin-bottom: 20px;
+    padding: 12px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+}
+
+.shortcut-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+kbd {
+    background: #333;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    font-family: monospace;
+}
+
+.btn-shortcut {
+    background: #2196F3;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-shortcut:hover {
+    background: #1976D2;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(33, 150, 243, 0.3);
+}
+
+.copy-format-options {
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+    padding: 12px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    transition: background 0.2s;
+    border-radius: 4px;
+    padding-left: 8px;
+    margin-bottom: 4px;
+}
+
+.radio-option:hover {
+    background: #f5f5f5;
+}
+
+.radio-option:last-child {
+    margin-bottom: 0;
+}
+
+.radio-option input[type="radio"] {
+    margin-right: 10px;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    accent-color: #2196F3;
+}
+
+.radio-option span {
+    flex: 1;
+    user-select: none;
+}
+
+.section {
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.text-history {
+    max-height: 200px;
+    overflow-y: auto;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+}
+
+.text-history-item {
+    padding: 12px;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: background 0.2s;
+    position: relative;
+}
+
+.text-history-item:hover {
+    background: #f5f5f5;
+}
+
+.text-history-item-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.text-history-item:last-child {
+    border-bottom: none;
+}
+
+.text-history-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.text-history-item-url {
+    font-size: 11px;
+    color: #999;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 200px;
+}
+
+.text-history-item-time {
+    font-size: 11px;
+    color: #999;
+}
+
+.text-history-item-text {
+    font-size: 13px;
+    color: #333;
+    line-height: 1.5;
+    max-height: 60px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    flex: 1;
+}
+
+.text-history-copy-btn {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+    transition: all 0.2s;
+    flex-shrink: 0;
+    color: #666;
+    opacity: 0.6;
+}
+
+.text-history-item:hover .text-history-copy-btn {
+    display: block;
+}
+
+.text-history-copy-btn:hover {
+    background: rgba(33, 150, 243, 0.1);
+    color: #2196F3;
+    opacity: 1;
+}
+
+.text-history-copy-btn:active {
+    transform: scale(0.95);
+}
+
+.copy-icon-svg {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+}
+
+.text-display-wrapper {
+    position: relative;
+}
+
+.text-display {
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+    padding: 12px;
+    min-height: 200px;
+    max-height: 500px;
+    overflow-y: auto;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #333;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    resize: vertical;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.expand-btn {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    width: 32px;
+    height: 32px;
+    background: rgba(33, 150, 243, 0.9);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: none; /* 默认隐藏，有内容时显示 */
+    align-items: center;
+    justify-content: center;
+    color: white;
+    transition: all 0.2s;
+    z-index: 10;
+    opacity: 0.7;
+}
+
+.expand-btn:hover {
+    background: rgba(33, 150, 243, 1);
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.expand-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+.text-display:focus {
+    outline: none;
+    border-color: #2196F3;
+    box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.1);
+}
+
+.text-display[readonly] {
+    background: #f9f9f9;
+    cursor: default;
+}
+
+.text-display:not([readonly]) {
+    background: white;
+    cursor: text;
+}
+
+.empty-state {
+    text-align: center;
+    color: #999;
+    padding: 40px 20px;
+    font-size: 14px;
+}
+
+/* 滚动条样式 */
+.text-history::-webkit-scrollbar,
+.text-display::-webkit-scrollbar {
+    width: 6px;
+}
+
+.text-history::-webkit-scrollbar-track,
+.text-display::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.text-history::-webkit-scrollbar-thumb,
+.text-display::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 3px;
+}
+
+.text-history::-webkit-scrollbar-thumb:hover,
+.text-display::-webkit-scrollbar-thumb:hover {
+    background: #999;
+}
+
+/* 模态框样式现在在 content.css 中，因为模态框在网页中显示 */
+
